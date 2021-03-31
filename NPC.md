@@ -1,6 +1,5 @@
-| Syntax      | Description | Test Text     |
-| :---        |    :----:   |          ---: |
-| Paragraph   | Text        | And more      |
-| Paragraph   | Text        | And more      |
-| Paragraph   | Text        | And more      |
-| Paragraph   | Text        | And more      |
+
+
+| INDEX|  IMAGE | DIR  |
+| :--- | :----: | ---: |
+| 00  | <img src="https://github.com/etorth/mir2x/raw/master/wiki/npc_face/00.PNG"/> | ?   |
