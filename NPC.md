@@ -90,4 +90,3 @@
 | 87 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/npc/87.PNG"/> | ? |
 | 88 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/npc/88.PNG"/> | ? |
 | 89 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/npc/89.PNG"/> | ? |
-| 90 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/npc/90.PNG"/> | ? |
