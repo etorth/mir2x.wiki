@@ -58,7 +58,7 @@ local function onSellChestnut(uid, chestnutName, currTagName, lastTagName)
     end
 end
 
-processNPCEvent =
+processNPCEvent = -- a required global table of callbacks, this is the main part of NPC script
 {
     [SYS_NPCINIT] = function(uid, value)
         if uidQueryRedName(uid) then
