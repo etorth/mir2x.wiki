@@ -12,11 +12,13 @@ an example:
 
 here ```map_name``` is where the NPC stands, ```npc_name``` is the NPC's name, if there are NPC's with same name, use ```_<index>``` as in the example, name duplication is common in mir3, like several ```六面神石``` on same map.
 
+Put the script in ```<server-dir>/script/npc``` to get automatically loaded.
+
 ### NPC script is written in lua, an example for the ```栗子商人```
 
 ```lua
-setNPCLook(3)
-setNPCGLoc(382, 141)
+setNPCLook(3)         -- NPC gfx index, check the wiki table
+setNPCGLoc(382, 141)  -- the location of the NPC
 
 local function onSellChestnut(uid, chestnutName, currTagName, lastTagName)
     local priceTable = {
