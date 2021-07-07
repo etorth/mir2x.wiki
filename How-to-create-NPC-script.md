@@ -17,8 +17,8 @@ Put the script in ```<server-dir>/script/npc``` to get automatically loaded.
 ### NPC script is written in lua, an example for the ```栗子商人```
 
 ```lua
-setNPCLook(3)         -- NPC gfx index, check the wiki table
-setNPCGLoc(382, 141)  -- the location of the NPC
+setNPCLook(3)
+setNPCGLoc(382, 141)
 
 local function onSellChestnut(uid, chestnutName, currTagName, lastTagName)
     local priceTable = {
@@ -37,28 +37,26 @@ local function onSellChestnut(uid, chestnutName, currTagName, lastTagName)
         uidPostXML(uid,
         [[
             <layout>
-                <par>请收下<t color="RED">%d</t>金币</par>
+                <par>请收下<t color="red">%d</t>金币</par>
                 <par></par>
-
-                <par><event id="%s">还卖其它的%s</event></par>
+                <par><event id="%s" arg="%s">还卖其它的%s</event></par>
                 <par><event id="%s">前一步</event></par>
                 <par><event id="%s">关闭</event></par>
             </layout>
-        ]], priceTable[chestnutName], currTagName, chestnutName, lastTagName, SYS_NPCDONE)
+        ]], priceTable[chestnutName], currTagName, chestnutName, chestnutName, lastTagName, SYS_NPCDONE)
     else
         uidPostXML(uid,
         [[
             <layout>
                 <par>哼，你没带%s来，快去找！</par>
                 <par></par>
-
                 <par><event id="%s">关闭</event></par>
             </layout>
         ]], chestnutName, SYS_NPCDONE)
     end
 end
 
-processNPCEvent = -- required global table of callbacks, this is the main part of NPC script
+processNPCEvent =
 {
     [SYS_NPCINIT] = function(uid, value)
         if uidQueryRedName(uid) then
@@ -67,7 +65,6 @@ processNPCEvent = -- required global table of callbacks, this is the main part o
                 <layout>
                     <par>跟你这种人我无话可说。</par>
                     <par></par>
-
                     <par><event id="%s">关闭</event></par>
                 </layout>
             ]], SYS_NPCDONE)
@@ -78,31 +75,18 @@ processNPCEvent = -- required global table of callbacks, this is the main part o
                     <par>欢迎光临，对，我就是买栗子的。 如果你能给我找来那些味道又好，营养又好的栗子，我就送你一份大礼。</par>
                     <par>你有栗子吗？</par>
                     <par></par>
-
-                    <par><event id="npc_goto_1">带来了金色栗子，你要卖吗？</event></par>
-                    <par><event id="npc_goto_2">带来了银色栗子，你要卖吗？</event></par>
-                    <par><event id="npc_goto_3">带来了铜色栗子，你要卖吗？</event></par>
-                    <par><event id="npc_goto_4">带来了褐色栗子，你要卖吗？</event></par>
+                    <par><event id="npc_goto_trade" arg="金色栗子">带来了金色栗子，你要卖吗？</event></par>
+                    <par><event id="npc_goto_trade" arg="银色栗子">带来了银色栗子，你要卖吗？</event></par>
+                    <par><event id="npc_goto_trade" arg="铜色栗子">带来了铜色栗子，你要卖吗？</event></par>
+                    <par><event id="npc_goto_trade" arg="褐色栗子">带来了褐色栗子，你要卖吗？</event></par>
                     <par><event id="%s">马上去给你找</event></par>
                 </layout>
             ]], SYS_NPCDONE)
         end
     end,
 
-    ["npc_goto_1"] = function(uid, value)
-        onSellChestnut(uid, '金色栗子', "npc_goto_1", SYS_NPCINIT)
-    end,
-
-    ["npc_goto_2"] = function(uid, value)
-        onSellChestnut(uid, '银色栗子', "npc_goto_2", SYS_NPCINIT)
-    end,
-
-    ["npc_goto_3"] = function(uid, value)
-        onSellChestnut(uid, '铜色栗子', "npc_goto_3", SYS_NPCINIT)
-    end,
-
-    ["npc_goto_4"] = function(uid, value)
-        onSellChestnut(uid, '褐色栗子', "npc_goto_4", SYS_NPCINIT)
+    ["npc_goto_trade"] = function(uid, value)
+        onSellChestnut(uid, value, "npc_goto_trade", SYS_NPCINIT)
     end,
 }
 ```
