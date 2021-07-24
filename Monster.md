@@ -1,7 +1,7 @@
 Please open issue if the name/translation is not correct.
 
 | INDEX | GFX_IDX | NAME | NAME_ENGLISH| FILE | IMAGE | AI_IMPL |
-| ----: | :-----: | :---: | :---: |:--- | :---: | :---: |
+| :---: | :---: | :---: | :---: |:---: | :---: | :---: |
 | 0 | 0X00 | 沙漠蜥蜴| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/00.PNG"/> | :heavy_check_mark: |
 | 1 | 0X01 | 夜行鬼| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/01.PNG"/> | ? |
 | 2 | 0X02 | 触角神魔| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/02.PNG"/> | :heavy_check_mark: |
