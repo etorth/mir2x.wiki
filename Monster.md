@@ -1,9 +1,11 @@
+Please open issue if the name/translation is not correct.
+
 | INDEX | GFX_IDX | NAME | NAME_ENGLISH| FILE | IMAGE | DIR  |
 | ----: | :-----: | :---: | :---: |:--- | :---: | ---: |
 |   0 | 0X00 | 未命名 | unnamed | Mon-1  | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/00.PNG"/> | ? |
 |   1 | 0X01 | 未命名 | unnamed | Mon-1  | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/01.PNG"/> | ? |
 |   2 | 0X02 | 未命名 | unnamed | Mon-1  | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/02.PNG"/> | ? |
-|   3 | 0X03 | 未命名 | unnamed | Mon-1  | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/03.PNG"/> | ? |
+|   3 | 0X03 | 沙鬼 | SandGhost | Mon-1  | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/03.PNG"/> | ? |
 |   4 | 0X04 | 未命名 | unnamed | Mon-1  | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/04.PNG"/> | ? |
 |   5 | 0X05 | 未命名 | unnamed | Mon-1  | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/05.PNG"/> | ? |
 |   6 | 0X06 | 未命名 | unnamed | Mon-1  | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/06.PNG"/> | ? |
