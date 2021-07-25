@@ -51,9 +51,9 @@ Please open issue if the name/translation is not correct.
 | 46 | 0X2F | 粪虫| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2F.PNG"/> ||
 | 47 | 0X30 | 雷电僵尸| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/30.PNG"/> | :heavy_check_mark: |
 | 48 | 0X31 | 僧侣僵尸| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/31.PNG"/> | :heavy_check_mark: |
-| 49 | 0X32 | 僵尸| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/32.PNG"/> ||
-| 50 | 0X33 | 僵尸| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/33.PNG"/> ||
-| 51 | 0X34 | 腐僵| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/34.PNG"/> ||
+| 49 | 0X32 | 僵尸| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/32.PNG"/> | :heavy_check_mark: |
+| 50 | 0X33 | 僵尸| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/33.PNG"/> | :heavy_check_mark: |
+| 51 | 0X34 | 腐僵| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/34.PNG"/> | :heavy_check_mark: |
 | 52 | 0X35 | 尸王| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/35.PNG"/> ||
 | 53 | 0X36 | 红蛇| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/36.PNG"/> ||
 | 54 | 0X37 | 虎卫| unnamed | Mon-6 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/37.PNG"/> ||
