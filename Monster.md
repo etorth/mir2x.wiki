@@ -6,7 +6,7 @@ Please open issue if the name/translation is not correct.
 | 1 | 0X01 | 夜行鬼| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/01.PNG"/> ||
 | 2 | 0X02 | 触角神魔| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/02.PNG"/> | :heavy_check_mark: |
 | 3 | 0X03 | 沙鬼| SandGhost | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/03.PNG"/> | :heavy_check_mark: |
-| 4 | 0X04 | 沙漠石人| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/04.PNG"/> ||
+| 4 | 0X04 | 沙漠石人| SandStoneMan | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/04.PNG"/> | :heavy_check_mark: |
 | 5 | 0X05 | 异界之门| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/05.PNG"/> ||
 | 6 | 0X06 | 轻甲守卫| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/06.PNG"/> ||
 | 7 | 0X07 | 蚂蚁道士| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/07.PNG"/> ||
