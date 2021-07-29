@@ -27,7 +27,7 @@ Please open issue if the name/translation is not correct.
 | 22 | 0X17 | 半兽战士| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/17.PNG"/> ||
 | 23 | 0X18 | 半兽勇士| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/18.PNG"/> ||
 | 24 | 0X19 | 毒蜘蛛| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/19.PNG"/> ||
-| 25 | 0X1A | 大刀卫士| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/1A.PNG"/> ||
+| 25 | 0X1A | 大刀卫士| Guard | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/1A.PNG"/> | :heavy_check_mark: |
 | 26 | 0X1B | 蛤蟆| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/1B.PNG"/> ||
 | 27 | 0X1C | 蝎子| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/1C.PNG"/> ||
 | 28 | 0X1D | 山洞蝙蝠| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/1D.PNG"/> ||
