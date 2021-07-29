@@ -20,7 +20,7 @@ Please open issue if the name/translation is not correct.
 | 15 | 0X10 | 劳动蚂蚁| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/10.PNG"/> ||
 | 16 | 0X11 | 诺马将士| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/11.PNG"/> ||
 | 17 | 0X12 | 诺马| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/12.PNG"/> ||
-| 18 | 0X13 | 红衣法师| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/13.PNG"/> ||
+| 18 | 0X13 | 红衣法师| RedClothWizard | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/13.PNG"/> | :heavy_check_mark: |
 | 19 | 0X14 | 鸡| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/14.PNG"/> ||
 | 20 | 0X15 | 鹿| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/15.PNG"/> ||
 | 21 | 0X16 | 半兽人| unnamed | Mon-3 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/16.PNG"/> ||
