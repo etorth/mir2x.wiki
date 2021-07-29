@@ -14,7 +14,7 @@ Please open issue if the name/translation is not correct.
 | 9 | 0X09 | 海神将领| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/09.PNG"/> ||
 | 10 | 0X0A | 霸王守卫| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/0A.PNG"/> ||
 | 11 | 0X0C | 犬猴魔| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/0C.PNG"/> ||
-| 12 | 0X0D | 诺马法老| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/0D.PNG"/> ||
+| 12 | 0X0D | 诺马法老| NumaWizard | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/0D.PNG"/> | :heavy_check_mark: |
 | 13 | 0X0E | 蚂蚁战士| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/0E.PNG"/> ||
 | 14 | 0X0F | 诺玛酋长| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/0F.PNG"/> ||
 | 15 | 0X10 | 劳动蚂蚁| unnamed | Mon-2 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/10.PNG"/> ||
