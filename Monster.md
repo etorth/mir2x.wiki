@@ -1,6 +1,6 @@
 Please open issue if the name/translation is not correct.
 
-| INDEX | GFX_IDX | NAME | NAME_ENGLISH| FILE | IMAGE | AI_IMPL |
+| INDEX | GFX_IDX | NAME | NAME_ENGLISH| FILE | IMAGE | AI |
 | :---: | :---: | :---: | :---: |:---: | :-----: | :---: |
 | 0 | 0X00 | 沙漠蜥蜴| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/00.PNG"/> ||
 | 1 | 0X01 | 夜行鬼| unnamed | Mon-1 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/01.PNG"/> ||
