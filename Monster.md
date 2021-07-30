@@ -37,7 +37,7 @@ Please open issue if the name/translation is not correct.
 | 32 | 0X21 | 掷斧骷髅| unnamed | Mon-4 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/21.PNG"/> | :heavy_check_mark: |
 | 33 | 0X22 | 骷髅战士| unnamed | Mon-4 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/22.PNG"/> ||
 | 34 | 0X23 | 骷髅战将| unnamed | Mon-4 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/23.PNG"/> ||
-| 35 | 0X24 | 骷髅精灵| unnamed | Mon-4 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/24.PNG"/> ||
+| 35 | 0X24 | 骷髅精灵| SkeletonElite | Mon-4 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/24.PNG"/> | :heavy_check_mark: |
 | 36 | 0X25 | 洞蛆| unnamed | Mon-4 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/25.PNG"/> ||
 | 37 | 0X26 | 多钩猫| unnamed | Mon-4 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/26.PNG"/> ||
 | 38 | 0X27 | 钉耙猫| unnamed | Mon-4 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/27.PNG"/> ||
