@@ -44,7 +44,7 @@ Please open issue if the name/translation is not correct.
 | 39 | 0X28 | 稻草人| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/28.PNG"/> | :heavy_check_mark: |
 | 40 | 0X29 | 沃玛战士| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/29.PNG"/> ||
 | 41 | 0X2A | 沃玛勇士| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2A.PNG"/> ||
-| 42 | 0X2B | 火焰沃玛| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2B.PNG"/> ||
+| 42 | 0X2B | 火焰沃玛| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2B.PNG"/> | :heavy_check_mark: |
 | 43 | 0X2C | 沃玛护卫| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2C.PNG"/> ||
 | 44 | 0X2D | 沃玛教主| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2D.PNG"/> ||
 | 45 | 0X2E | 暗黑战士| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2E.PNG"/> ||
