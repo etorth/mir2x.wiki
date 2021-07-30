@@ -47,7 +47,7 @@ Please open issue if the name/translation is not correct.
 | 42 | 0X2B | 火焰沃玛| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2B.PNG"/> | :heavy_check_mark: |
 | 43 | 0X2C | 沃玛护卫| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2C.PNG"/> ||
 | 44 | 0X2D | 沃玛教主| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2D.PNG"/> | :heavy_check_mark: |
-| 45 | 0X2E | 暗黑战士| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2E.PNG"/> ||
+| 45 | 0X2E | 暗黑战士| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2E.PNG"/> | :heavy_check_mark: |
 | 46 | 0X2F | 粪虫| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/2F.PNG"/> ||
 | 47 | 0X30 | 雷电僵尸| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/30.PNG"/> | :heavy_check_mark: |
 | 48 | 0X31 | 僧侣僵尸| unnamed | Mon-5 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/31.PNG"/> | :heavy_check_mark: |
