@@ -76,7 +76,7 @@ Please open issue if the name/translation is not correct.
 | 71 | 0X48 | 蝴蝶虫| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/48.PNG"/> ||
 | 72 | 0X49 | 角蝇| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/49.PNG"/> | :heavy_check_mark: |
 | 73 | 0X4A | 蝙蝠| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/4A.PNG"/> ||
-| 74 | 0X4B | 楔蛾| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/4B.PNG"/> ||
+| 74 | 0X4B | 楔蛾| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/4B.PNG"/> | :heavy_check_mark: |
 | 75 | 0X4C | 红野猪| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/4C.PNG"/> ||
 | 76 | 0X4D | 黑野猪| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/4D.PNG"/> ||
 | 77 | 0X4E | 白野猪| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/4E.PNG"/> ||
