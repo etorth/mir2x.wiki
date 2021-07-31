@@ -83,9 +83,9 @@ Please open issue if the name/translation is not correct.
 | 78 | 0X4F | 蝎蛇| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/4F.PNG"/> ||
 | 79 | 0X50 | 邪恶蝎蛇| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/50.PNG"/> ||
 | 80 | 0X51 | 大老鼠| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/51.PNG"/> ||
-| 81 | 0X52 | 祖玛弓箭手| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/52.PNG"/> ||
-| 82 | 0X53 | 祖玛雕像| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/53.PNG"/> ||
-| 83 | 0X54 | 祖玛卫士| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/54.PNG"/> ||
+| 81 | 0X52 | 祖玛弓箭手| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/52.PNG"/> | :heavy_check_mark: |
+| 82 | 0X53 | 祖玛雕像| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/53.PNG"/> | :heavy_check_mark: |
+| 83 | 0X54 | 祖玛卫士| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/54.PNG"/> | :heavy_check_mark: |
 | 84 | 0X55 | 祖玛教主| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/55.PNG"/> ||
 | 85 | 0X56 | 弓箭卫士| unnamed | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/56.PNG"/> ||
 | 86 | 0X59 | 神兽| TaoDog | Mon-9 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/59.PNG"/> ||
