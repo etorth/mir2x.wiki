@@ -68,7 +68,7 @@ Please open issue if the name/translation is not correct.
 | 63 | 0X40 | 巨型多角虫| unnamed | Mon-7 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/40.PNG"/> ||
 | 64 | 0X41 | 狼| unnamed | Mon-7 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/41.PNG"/> ||
 | 65 | 0X42 | 洞穴蜈蚣| unnamed | Mon-7 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/42.PNG"/> ||
-| 66 | 0X43 | 触龙神| unnamed | Mon-7 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/43.PNG"/> ||
+| 66 | 0X43 | 触龙神| unnamed | Mon-7 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/43.PNG"/> | :heavy_check_mark: |
 | 67 | 0X44 | 黑色恶蛆| unnamed | Mon-7 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/44.PNG"/> ||
 | 68 | 0X45 | 钳虫| unnamed | Mon-7 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/45.PNG"/> ||
 | 69 | 0X46 | 邪恶钳虫| unnamed | Mon-8 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/46.PNG"/> ||
