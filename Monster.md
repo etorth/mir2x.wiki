@@ -92,7 +92,7 @@ Please open issue if the name/translation is not correct.
 | 87 | 0X5A | 神兽| TaoDog | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5A.PNG"/> | :heavy_check_mark: |
 | 88 | 0X5B | 沃玛战将| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5B.PNG"/> ||
 | 89 | 0X5C | 恶形鬼| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5C.PNG"/> ||
-| 90 | 0X5D | 爆毒神魔| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5D.PNG"/> ||
+| 90 | 0X5D | 爆毒神魔| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5D.PNG"/> | :heavy_check_mark: |
 | 91 | 0X5E | 沙漠鱼魔| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5E.PNG"/> ||
 | 92 | 0X5F | 沙漠树魔| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5F.PNG"/> | :heavy_check_mark: |
 | 93 | 0X60 | 爆毒蚂蚁| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/60.PNG"/> ||
