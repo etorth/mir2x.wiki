@@ -102,9 +102,9 @@ Please open issue if the name/translation is not correct.
 | 97 | 0X65 | 月魔蜘蛛| SpiderBat | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/65.PNG"/> | :heavy_check_mark: |
 | 98 | 0X66 | 独眼蜘蛛| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/66.PNG"/> ||
 | 99 | 0X67 | 天狼蜘蛛| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/67.PNG"/> ||
-| 100 | 0X68 | 赤月恶魔| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/68.PNG"/> ||
-| 101 | 0X69 | 爆裂蜘蛛| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/69.PNG"/> ||
-| 102 | 0X6A | 幻影蜘蛛| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/6A.PNG"/> ||
+| 100 | 0X68 | 赤月恶魔| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/68.PNG"/> | :heavy_check_mark: |
+| 101 | 0X69 | 爆裂蜘蛛| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/69.PNG"/> | :heavy_check_mark: |
+| 102 | 0X6A | 幻影蜘蛛| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/6A.PNG"/> | :heavy_check_mark: |
 | 103 | 0X6B | 血巨人| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/6B.PNG"/> ||
 | 104 | 0X6C | 血金刚| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/6C.PNG"/> ||
 | 105 | 0X6D | 赤血恶魔| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/6D.PNG"/> ||
