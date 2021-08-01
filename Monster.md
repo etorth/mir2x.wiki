@@ -96,7 +96,7 @@ Please open issue if the name/translation is not correct.
 | 91 | 0X5E | 沙漠鱼魔| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5E.PNG"/> ||
 | 92 | 0X5F | 沙漠树魔| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/5F.PNG"/> | :heavy_check_mark: |
 | 93 | 0X60 | 爆毒蚂蚁| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/60.PNG"/> | :heavy_check_mark: |
-| 94 | 0X61 | 沙漠风魔| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/61.PNG"/> ||
+| 94 | 0X61 | 沙漠风魔| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/61.PNG"/> | :heavy_check_mark: |
 | 95 | 0X62 | 诺玛教主| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/62.PNG"/> ||
 | 96 | 0X63 | 神舰守卫| unnamed | Mon-10 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/63.PNG"/> ||
 | 97 | 0X65 | 月魔蜘蛛| unnamed | Mon-11 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/65.PNG"/> ||
