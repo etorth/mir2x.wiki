@@ -118,7 +118,7 @@ Please open issue if the name/translation is not correct.
 | 113 | 0X75 | 未知| unnamed | Mon-12 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/75.PNG"/> ||
 | 114 | 0X76 | 未知| unnamed | Mon-12 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/76.PNG"/> ||
 | 115 | 0X77 | 猪| unnamed | Mon-12 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/77.PNG"/> ||
-| 116 | 0X78 | 霸王教主| unnamed | Mon-13 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/78.PNG"/> ||
+| 116 | 0X78 | 霸王教主| unnamed | Mon-13 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/78.PNG"/> | :heavy_check_mark: |
 | 117 | 0X79 | 牛| unnamed | Mon-13 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/79.PNG"/> ||
 | 118 | 0X7A | 诺玛| unnamed | Mon-13 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/7A.PNG"/> ||
 | 119 | 0X7B | 未知| unnamed | Mon-13 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/7B.PNG"/> ||
