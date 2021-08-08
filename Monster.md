@@ -128,8 +128,8 @@ Please open issue if the name/translation is not correct.
 | 123 | 0X7F | 栗子树| unnamed | Mon-13 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/7F.PNG"/> ||
 | 124 | 0X80 | 诺玛| unnamed | Mon-13 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/80.PNG"/> ||
 | 125 | 0X81 | 诺玛| unnamed | Mon-13 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/81.PNG"/> ||
-| 126 | 0X82 | 潘夜右护卫| unnamed | Mon-14 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/82.PNG"/> ||
-| 127 | 0X83 | 潘夜左护卫| unnamed | Mon-14 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/83.PNG"/> ||
+| 126 | 0X82 | 潘夜右护卫| unnamed | Mon-14 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/82.PNG"/> | :heavy_check_mark: |
+| 127 | 0X83 | 潘夜左护卫| unnamed | Mon-14 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/83.PNG"/> | :heavy_check_mark: |
 | 128 | 0X84 | 腐蚀人鬼| unnamed | Mon-14 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/84.PNG"/> ||
 | 129 | 0X85 | 潘夜冰魔| unnamed | Mon-14 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/85.PNG"/> ||
 | 130 | 0X86 | 潘夜云魔| unnamed | Mon-14 | <img src="https://raw.githubusercontent.com/etorth/mir2x_wiki/main/monster/86.PNG"/> ||
