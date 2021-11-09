@@ -8,7 +8,7 @@ https://gameinstitute.qq.com/community/detail/128151
 
 https://www.bilibili.com/read/cv10953840
 
-https://dota2.fandom.com/zh/wiki/%E6%9C%BA%E5%88%B6
+https://dota2.fandom.com/zh/wiki/Dota_2_Wiki
 
 从此文看出buff可以分解成functors, functor看起来就这么几种：
 
