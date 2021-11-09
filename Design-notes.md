@@ -1,5 +1,7 @@
 1. How to design the buff system:
 
+https://zhuanlan.zhihu.com/p/83817526
+
 https://www.igiven.com/unity-2020-02-16-buff-system/
 
 https://gameinstitute.qq.com/community/detail/128151
