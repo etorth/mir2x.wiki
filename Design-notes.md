@@ -37,6 +37,8 @@ https://dota2.fandom.com/zh/wiki/Dota_2_Wiki
 - 攻击免疫	单位无法被普通攻击。已经发出的攻击弹道无法伤害以及影响到此单位。单位仍会被物理技能伤害所影响。
 - 虚无	单位变成幽魂形态，无法被物理攻击，但是承受更多的魔法伤害。虚无单位被缴械攻击免疫。
 
+More:
+![dota2](https://user-images.githubusercontent.com/1754214/141227216-3eb60dc4-056c-47d1-8956-578dfbc76c78.png)
 
 2. Numerical system:
 
