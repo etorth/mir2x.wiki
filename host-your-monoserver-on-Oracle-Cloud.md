@@ -116,8 +116,147 @@ You can host monoserver on **Oracle Cloud** without costing a penny.
           EndSubSection
   EndSection
   ```
-- now install and configure the vnc server
+- now install and configure the vnc server, this section is copied from https://linuxize.com/post/how-to-install-and-configure-vnc-on-ubuntu-20-04/
   ```shell
   sudo apt-get install tigervnc-standalone-server
   ```
+  once the VNC server is installed, the next step is to create the initial user configuration and set up the password. Set the user password using the ```vncpasswd``` command. Do not use sudo when running the command below:
+  ```shell
+  vncpasswd
+  ```
+  you will be prompted to enter and confirm the password and whether to set it as a view-only password. If you choose to set up a view-only password, the user will not be able to interact with the VNC instance with the mouse and the keyboard.
+  ```text
+  Password:
+  Verify:
+  Would you like to enter a view-only password (y/n)? n
+  ```
+
+  the password file is stored in the ```~/.vnc``` directory, which is created if not present. Next, we need to configure TigerVNC to use Xfce. To do so, create the following file
+  ```shell
+  vi ~/.vnc/xstartup
+  ```
+
+  and put following content info the file ~/.vnc/xstartup
+
+  ```shell
+  #!/bin/sh
+  unset SESSION_MANAGER
+  unset DBUS_SESSION_BUS_ADDRESS
+  exec startxfce4
+  ```
+  The commands above are automatically executed whenever you start or restart the ```TigerVNC``` server. The ```~/.vnc/xstartup``` file also needs to have execute permissions. Use the chmod command to set the file permissions:
+  ```shell
+  chmod a+x ~/.vnc/xstartup
+  ```
+
+  If you need to pass additional options to the VNC server, create a file named ```config``` and add one option per line. Here is an example:
+  ```shell
+  vi ~/.vnc/config
+  ```
+
+  and put following content info file ```~/.vnc/confg```
+  ```text
+  geometry=1920x1080
+  dpi=96
+  ```
+  You can now start the VNC server using the vncserver command:
+  ```shell
+  vncserver
+  ```
+  which should outputs like:
+
+  ```log
+  New 'server2.linuxize.com:1 (<your-user-name>)' desktop at :1 on machine server2.linuxize.com
+
+  Starting applications specified in /home/<your-user-name>/.vnc/xstartup
+  Log file is /home/linuxize/.vnc/server2.<your-user-name>.com:1.log
+
+  Use xtigervncviewer -SecurityTypes VncAuth -passwd /home/<your-user-name>/.vnc/passwd :1 to connect to the VNC server.
+  ```
+
+  Note the ```:1``` after the ```hostname``` in the output above. This indicates the number of the display port on which the vnc server is running. In this example, the server is running on TCP port 5901 (5900+1). If you create a second instance with vncserver it will run on the next free port i.e ```:2```, which means that the server is running on port 5902 (5900+2).
+
+  What is important to remember is that when working with VNC servers, ```:X``` is a display port that refers to ```5900+X```.
+
+  You can get a list of all the currently running VNC sessions by typing:
+  ```shell
+  vncserver -list
+  ```
+
+  which outputs like:
+  ```log
+  TigerVNC server sessions:
+
+  X DISPLAY #   RFB PORT #   PROCESS ID
+  :1            5901         5710
+  ```
+
+  Before continuing with the next step, stop the VNC instance using the ```vncserver``` command with a ```-kill``` option and the server number as an argument. In this example, the server is running in port 5901 (:1), so we’ll stop it with:
+  ```shell
+  vncserver -kill :1
+  ```
+
+  which outputs like:
+  ```shell
+  Killing Xtigervnc process ID 5710... success!
+  ```
   
+  Instead of manually starting the VNC session, let’s create a systemd unit file so that you start, stop, and restart the VNC service as needed.
+  ```shell
+  sudo vi /etc/systemd/system/vncserver@.service
+  ```
+
+  and put following content into the file ```/etc/systemd/system/vncserver@.service```, ***make sure to change the username on line 7 to match your username***, for this tutorial since we uses Oracle Cloud with ubuntu image, <your-user-name> is ```ubuntu```.
+  ```text
+  [Unit]
+  Description=Remote desktop service (VNC)
+  After=syslog.target network.target
+
+  [Service]
+  Type=simple
+  User=<your-user-name>
+  PAMName=login
+  PIDFile=/home/%u/.vnc/%H%i.pid
+  ExecStartPre=/bin/sh -c '/usr/bin/vncserver -kill :%i > /dev/null 2>&1 || :'
+  ExecStart=/usr/bin/vncserver :%i -geometry 1440x900 -alwaysshared -fg -localhost no
+  ExecStop=/usr/bin/vncserver -kill :%i
+
+  [Install]
+  WantedBy=multi-user.target
+  ```
+  Notify systemd that a new unit file is created:
+  ```shell
+  sudo systemctl daemon-reload
+  ```
+  Enable the service to start on boot:
+  ```shell
+  sudo systemctl enable vncserver@1.service
+  ```
+  The number 1 after the @ sign defines the display port on which the VNC service will run. This means that the VNC server will listen on port 5901, as we discussed in the previous section.
+
+  Start the VNC service by executing:
+  ```shell
+  sudo systemctl start vncserver@1.service
+  ```
+  
+  Verify that the service is successfully started with:
+  ```shell
+  sudo systemctl status vncserver@1.service
+  ```
+
+  It should output something like:
+  ```log
+  vncserver@1.service - Remote desktop service (VNC)
+     Loaded: loaded (/etc/systemd/system/vncserver@.service; enabled; vendor preset: enabled)
+     Active: active (running) since Fri 2021-03-26 20:00:59 UTC; 3s ago
+  ...
+  ```
+  If the outputs shows ```inactive(dead)``` you may need to restart the service and review the log.
+  
+- Connect to the server usin vnc client, you may need to use ```ssh tunneling``` for secure connection, but skipped for this tutorial.
+  
+  - I use mobaXterm as example, you need to create a new sesstion as following:
+  ![image](https://user-images.githubusercontent.com/1754214/167319705-7f3e364a-25fa-4163-bdde-ce75c4c4bbfe.png)
+
+  - Click "OK" and input the password you previously set by ```vcnpasswd```, then you should be able to connect to the server.
+ 
