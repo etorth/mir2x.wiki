@@ -258,5 +258,7 @@ You can host monoserver on **Oracle Cloud** without costing a penny.
   - I use mobaXterm as example, you need to create a new sesstion as following:
   ![image](https://user-images.githubusercontent.com/1754214/167319705-7f3e364a-25fa-4163-bdde-ce75c4c4bbfe.png)
 
-  - Click "OK" and input the password you previously set by ```vcnpasswd```, then you should be able to connect to the server.
+  - Click "OK" and input the password you previously set by ```vcnpasswd```, then you should be able to connect to the server, you can change configuration in ```~/.vnc/confg``` to setup the screen size and resolution.
+  ![image](https://user-images.githubusercontent.com/1754214/167319836-244221b4-265c-4ab0-ad2b-87a4fbab5532.png)
+
  
