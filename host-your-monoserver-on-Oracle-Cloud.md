@@ -28,7 +28,7 @@ You can host your monoserver on **Oracle Cloud** without costing a penny.
   - in mobaXterm, select "Session"
 ![image](https://user-images.githubusercontent.com/1754214/167316219-681a4ddb-3cbb-4562-b4d4-a14d4e442abc.png)
 
-  - create ssh session, and setup information as following:
+  - create ssh session, and setup information as following, then click "OK".
     - Remote host: the public IP address of your vm instance
     - Specify username: "ubuntu" if you selected vm instance image as "Ubuntu", if you select other images, it's different.
     - Use private key: enable this and use the "private key file" you saved here.
