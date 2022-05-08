@@ -28,9 +28,32 @@ You can host your monoserver on **Oracle Cloud** without costing a penny.
   - in mobaXterm, select "Session"
 ![image](https://user-images.githubusercontent.com/1754214/167316219-681a4ddb-3cbb-4562-b4d4-a14d4e442abc.png)
 
-  - create ssh session, and setup information as following, then click "OK".
+  - create ssh session, and setup information as following, then click "OK"
     - Remote host: the public IP address of your vm instance
     - Specify username: "ubuntu" if you selected vm instance image as "Ubuntu", if you select other images, it's different.
     - Use private key: enable this and use the "private key file" you saved here.
 ![image](https://user-images.githubusercontent.com/1754214/167316479-54ac79ed-076e-48d5-a3a1-c50716277914.png)
+
+  - now you should be able to login into the vm instance
+![image](https://user-images.githubusercontent.com/1754214/167316694-ad69cd5c-7cab-4a44-90f0-4a5800b0f5ec.png)
+
+
+- for many people if they only needs a linux playground they can stop here, the vm instance is a fully powered linux system. For us since we need to run monoserver on this linux and connects to it, we continue for more configuration.
+
+- configure the vm instance subnet to allow all outside connects into this machine
+
+  - Select "Primary VNIC/subnet"
+![image](https://user-images.githubusercontent.com/1754214/167316901-aa21efc5-f6ba-44bf-81d6-ceed49332fb1.png)
+
+  - Select "Default Security List"
+![image](https://user-images.githubusercontent.com/1754214/167317045-a2517ee3-61bd-4c6d-b543-6e5efb221e1e.png)
+
+  - Select "Add Ingress Rules"
+![image](https://user-images.githubusercontent.com/1754214/167317086-2cf17df4-0243-4e64-8cb2-b8c499be0096.png)
+
+  - Select "CIDR/0.0.0.0/0/All Protocols"
+![image](https://user-images.githubusercontent.com/1754214/167317151-7534256f-0e07-44c3-88d4-ba6e736e6214.png)
+
+  - Then you should see a new rule in the list
+![image](https://user-images.githubusercontent.com/1754214/167317187-b1645d3d-8dbe-4b3a-8d9d-ceb4037bee0e.png)
 
