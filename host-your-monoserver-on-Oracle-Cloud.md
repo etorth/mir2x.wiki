@@ -1,5 +1,36 @@
-You can host your monoserver on ```Oracle Cloud``` without costing a penny.
+You can host your monoserver on **Oracle Cloud** without costing a penny.
 
 - register for Oracle Cloud, it asks for your name/address/creditcard, but won't charge you if you select the free plan. There are tons of HOWTO if you google it.
 
-- when you have the Oracle Cloud account, you need to create an instance, aka a virtual machine.
+- when you have the Oracle Cloud account, you need to create a vm instance.
+
+  - goto compute/instances
+![image](https://user-images.githubusercontent.com/1754214/167315483-8fa7eed8-7f80-4a0d-b997-2179be2550e2.png)
+
+  - select "create instance"
+![image](https://user-images.githubusercontent.com/1754214/167315467-0ffd82b2-e795-4f9b-9f37-5a2e76747fdd.png)
+
+  - goto "Image and Shape", click "Edit"
+![image](https://user-images.githubusercontent.com/1754214/167315805-c40f7339-29a3-4650-8eaf-65f5c93a6366.png)
+
+  - goto "Change image", select Ubuntu or whatever you prefer
+![image](https://user-images.githubusercontent.com/1754214/167315685-f582e08e-2e23-413b-91f8-07a87cce4deb.png)
+
+  - goto "Add SSH keys", you can upload your own key-pair, or let it generate one for you, you need to **save the private key here** because you need it to ssh to the machine later, and this "save private key" will not be shown again
+![image](https://user-images.githubusercontent.com/1754214/167315789-6e65ef45-db0c-4fc6-ae3e-7e456bda0050.png)
+
+  - all set and click "create", the page jumps to the instance information page, it takes about 1 minutes for the machine goes into "RUNNING" mode, and you can see the public IP address you need to ssh to
+![image](https://user-images.githubusercontent.com/1754214/167315924-18a3ebcd-4ecd-4c2e-a346-500589327714.png)
+
+
+- now the machine is ready for you to login into, we can ssh into it, here needs the saved "private key file", I am using mobaxterm as example, it's free and convenient with the default X server, you don't need to install/configure any extra X server application like Xming.
+
+  - in mobaXterm, select "Session"
+![image](https://user-images.githubusercontent.com/1754214/167316219-681a4ddb-3cbb-4562-b4d4-a14d4e442abc.png)
+
+  - create ssh session, and setup information as following:
+    - Remote host: the public IP address of your vm instance
+    - Specify username: "ubuntu" if you selected vm instance image as "Ubuntu", if you select other images, it's different.
+    - Use private key: enable this and use the "private key file" you saved here.
+![image](https://user-images.githubusercontent.com/1754214/167316479-54ac79ed-076e-48d5-a3a1-c50716277914.png)
+
