@@ -86,4 +86,38 @@ You can host monoserver on **Oracle Cloud** without costing a penny.
 
 - install dummy video driver since our vm instance has no monitor, this step is critical otherwise you will get an blank screen when using vnc
   ```shell
-  sudo apt-get install 
+  sudo apt-get install xserver-xorg-video-dummy
+  ```
+  also create following configuration file
+  ```shell
+  sudo mkdir -p /etc/X11/xorg.conf.d
+  sudo vi /etc/X11/xorg.conf.d/10-headless.conf
+  ```
+  and put following content into the file /etc/X11/xorg.conf.d/10-headless.conf
+  ```text
+  Section "Monitor"
+          Identifier "dummy_monitor"
+          HorizSync 28.0-80.0
+          VertRefresh 48.0-75.0
+          Modeline "1920x1080" 172.80 1920 2040 2248 2576 1080 1081 1084 1118
+  EndSection
+
+  Section "Device"
+          Identifier "dummy_card"
+          VideoRam 256000
+          Driver "dummy"
+  EndSection
+
+  Section "Screen"
+          Identifier "dummy_screen"
+          Device "dummy_card"
+          Monitor "dummy_monitor"
+          SubSection "Display"
+          EndSubSection
+  EndSection
+  ```
+- now install and configure the vnc server
+  ```shell
+  sudo apt-get install tigervnc-standalone-server
+  ```
+  
