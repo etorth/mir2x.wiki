@@ -42,18 +42,33 @@ You can host your monoserver on **Oracle Cloud** without costing a penny.
 
 - configure the vm instance subnet to allow all outside connects into this machine
 
-  - Select "Primary VNIC/subnet"
+  - select "Primary VNIC/subnet"
 ![image](https://user-images.githubusercontent.com/1754214/167316901-aa21efc5-f6ba-44bf-81d6-ceed49332fb1.png)
 
-  - Select "Default Security List"
+  - select "Default Security List"
 ![image](https://user-images.githubusercontent.com/1754214/167317045-a2517ee3-61bd-4c6d-b543-6e5efb221e1e.png)
 
-  - Select "Add Ingress Rules"
+  - select "Add Ingress Rules"
 ![image](https://user-images.githubusercontent.com/1754214/167317086-2cf17df4-0243-4e64-8cb2-b8c499be0096.png)
 
-  - Select "CIDR/0.0.0.0/0/All Protocols"
+  - select "CIDR/0.0.0.0/0/All Protocols"
 ![image](https://user-images.githubusercontent.com/1754214/167317151-7534256f-0e07-44c3-88d4-ba6e736e6214.png)
 
-  - Then you should see a new rule in the list
+  - then you should see a new rule in the "Ingress Rules" list, this is important otherwise you client can not reach monoserver running in the vm instance
 ![image](https://user-images.githubusercontent.com/1754214/167317187-b1645d3d-8dbe-4b3a-8d9d-ceb4037bee0e.png)
 
+  - we also need to configure the running Linux OS inside the vm instance to open all ports, this is from: https://stackoverflow.com/a/54810101/1490269
+
+    for what I have tested, following commands are enough to open all ports
+
+    ```shell
+    sudo iptables -P INPUT ACCEPT
+    sudo iptables -P OUTPUT ACCEPT
+    sudo iptables -P FORWARD ACCEPT
+    sudo iptables -F
+    ```
+
+- till now the vm instance is ready to run any console command via ssh, if we run any X11 application, mobaXterm will automatically start the local X session for us as following, if local mobaXterm exits, the monoserver also exits.
+![image](https://user-images.githubusercontent.com/1754214/167317544-3000ab5f-116d-4cc5-a5a8-f3f4ac1b9518.png)
+
+- if we want everything running in remote vm instance, we need to install a headless vnc server.
