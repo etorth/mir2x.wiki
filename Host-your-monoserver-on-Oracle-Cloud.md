@@ -287,6 +287,14 @@ Remote VM instance has no monitor, we needs a headless ```VNC``` server running 
   - Click "OK" and input the password you previously set by ```vcnpasswd```, then you should be able to connect to the server, you can change configuration in ```~/.vnc/confg``` to setup the screen size and resolution:
   ![image](https://user-images.githubusercontent.com/1754214/167319836-244221b4-265c-4ab0-ad2b-87a4fbab5532.png)
 
+  - If failed to connect to the ```VNC``` server, you may need to try following commands again:
+  ```shell
+  sudo iptables -P INPUT ACCEPT
+  sudo iptables -P OUTPUT ACCEPT
+  sudo iptables -P FORWARD ACCEPT
+  sudo iptables -F
+  ```
+
 ## Host monoserver in VM instance
 
 ```mir2x``` can get built after you install ```gcc-11``` in VM instance, I tried but because of the limited ```1 GBytes``` memory, the compilation fails. Alternatively I just build the server locally and upload to the VM instance.
