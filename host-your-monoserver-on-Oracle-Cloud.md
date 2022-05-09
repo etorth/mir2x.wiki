@@ -277,7 +277,7 @@ Remote VM instance has no monitor, we needs a headless ```VNC``` server running 
   ...
   ```
   
-If the outputs shows ```inactive(dead)``` you may need to restart the service and review the log.
+  If the outputs shows ```inactive(dead)``` you may need to restart the service and review the log.
   
 - Connect to the server using any VNC client, you may prefer to use ```ssh tunneling``` for secured connection, but I skipped for this tutorial.
   - I use ```mobaXterm``` as example, you need to create a new session as following:
