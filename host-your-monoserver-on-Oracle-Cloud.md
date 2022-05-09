@@ -257,7 +257,7 @@ Remote VM instance has no monitor, we needs a headless ```VNC``` server running 
   sudo systemctl enable vncserver@1.service
   ```
   
-  The number ```1``` after the ```@``` sign defines the display port on which the VNC service will run. This means that the VNC server will listen on port 5901, as we discussed in the previous section.
+  The number ```1``` after the ```@``` sign defines the display port on which the ```VNC``` service will run. This means that the ```VNC``` server will listen on port 5901, as we discussed in the previous section.
 
   Start the VNC service by executing:
   ```shell
@@ -283,5 +283,5 @@ If the outputs shows ```inactive(dead)``` you may need to restart the service an
   - I use ```mobaXterm``` as example, you need to create a new session as following:
     ![image](https://user-images.githubusercontent.com/1754214/167319705-7f3e364a-25fa-4163-bdde-ce75c4c4bbfe.png)
 
-  - Click ```OK``` and input the password you previously set by ```vcnpasswd```, then you should be able to connect to the server, you can change configuration in ```~/.vnc/confg``` to setup the screen size and resolution:
+  - Click "OK" and input the password you previously set by ```vcnpasswd```, then you should be able to connect to the server, you can change configuration in ```~/.vnc/confg``` to setup the screen size and resolution:
   ![image](https://user-images.githubusercontent.com/1754214/167319836-244221b4-265c-4ab0-ad2b-87a4fbab5532.png)
