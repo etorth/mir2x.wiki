@@ -67,7 +67,7 @@ By default you can not connect to ```monoserver``` running inside VM instance an
 
 - We also need to configure the running Linux OS inside the VM instance to open all ports, this is critical and original from [here](https://stackoverflow.com/a/54810101/1490269).
 
-  For what I have tested, following commands are enough to open all ports:
+  For what I have tested, following commands are enough to open all ports, but during the run looks every time after VM instance rebooted, I have to run following commands again:
 
     ```shell
     sudo iptables -P INPUT ACCEPT
@@ -75,8 +75,6 @@ By default you can not connect to ```monoserver``` running inside VM instance an
     sudo iptables -P FORWARD ACCEPT
     sudo iptables -F
     ```
-
-  But during the run looks every time after VM instance rebooted, I have to run above commands again.
 
 Till now the VM instance is ready to run any console command via ssh, if we run any X11 applications, ```mobaXterm``` will automatically start the local X session for us as following:
 
