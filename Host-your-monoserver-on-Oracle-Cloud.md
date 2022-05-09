@@ -230,7 +230,7 @@ Remote VM instance has no monitor, we needs a headless ```VNC``` server running 
   sudo vi /etc/systemd/system/vncserver@.service
   ```
 
-  And put following content into the file ```/etc/systemd/system/vncserver@.service```, ***make sure to change the username on line 7 to match your username***, for this tutorial since we uses Oracle Cloud with ubuntu image, <your-user-name> is ```ubuntu```.
+  And put following content into the file ```/etc/systemd/system/vncserver@.service```, ***make sure to change the username on line 7 to match your username***, for this tutorial since we use Oracle Cloud with ubuntu image, ```<your-user-name>``` is ```ubuntu```.
   ```text
   [Unit]
   Description=Remote desktop service (VNC)
