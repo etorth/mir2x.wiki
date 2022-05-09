@@ -314,4 +314,7 @@ Remote VM instance has no monitor, we needs a headless ```VNC``` server running 
   ![image](https://user-images.githubusercontent.com/1754214/167330819-dde8e139-8257-4b31-b027-8d57b5fdc7c1.png)
 
 - Locally run the ```client``` side with ```--server-ip``` option:
-  ![image](https://user-images.githubusercontent.com/1754214/167331180-da868165-bd9f-4291-89d7-f0ada5e5869a.png)
+  ![image](https://user-images.githubusercontent.com/1754214/167331239-56177a37-c83e-44cf-9d4a-157d7dfe6b8b.png)
+
+- Enjoy!
+  For any issue running the remote ```monoserver```, you can open issue in ```mir2x``` repo.
