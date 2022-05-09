@@ -76,6 +76,8 @@ By default you can not connect to ```monoserver``` running inside VM instance an
     sudo iptables -F
     ```
 
+  But during the run looks every time after VM instance rebooted, I have to run above commands again.
+
 Till now the VM instance is ready to run any console command via ssh, if we run any X11 applications, ```mobaXterm``` will automatically start the local X session for us as following:
 
 ![image](https://user-images.githubusercontent.com/1754214/167317544-3000ab5f-116d-4cc5-a5a8-f3f4ac1b9518.png)
