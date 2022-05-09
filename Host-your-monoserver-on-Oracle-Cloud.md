@@ -4,7 +4,7 @@ This can also be a general tutorial to configure a ```headless``` remote linux s
 
 # Create Oracle Cloud VM Instance
 
-Oracle Cloud has a convenient ```always-free``` plan which support you to create virtual machine instances running with 2 cores and 1 GBytes memory, check the main page [here](https://www.oracle.com/cloud/free/?source=CloudFree_CTA1_Default&intcmp=CloudFree_CTA1_Default).
+Oracle Cloud has a convenient ```always-free``` plan which supports you to create virtual machine instances running with 2 cores and 1 GBytes memory, check the main page [here](https://www.oracle.com/cloud/free/?source=CloudFree_CTA1_Default&intcmp=CloudFree_CTA1_Default).
 
 - Register Oracle Cloud, it asks for your name/address/credit-card, but won't charge you if you select the ```always-free``` plan. There are tons of HOWTO if you google it.
 
