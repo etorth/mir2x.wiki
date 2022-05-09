@@ -296,3 +296,19 @@ Remote VM instance has no monitor, we needs a headless ```VNC``` server running 
 
 - Then connect to the VM instance, the ```ssh browser``` is now enabled as high-lighted, it support file drag-and-drop, upload the ```monoserver```:
   ![image](https://user-images.githubusercontent.com/1754214/167330231-7ae76516-620a-4c6e-a9e1-9357010a9d74.png)
+
+- Run ```monoserver```, it may complain missing of ```libfltk``` and ```GLIBCXX_3.4.29```.
+  - Install ```libfltk```:
+    ```shell
+    sudo apt-get install libfltk1.3
+    ```
+  - Install ```GLIBCXX_3.4.29```:
+    ```shell
+    sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+    sudo apt-get update
+    sudo apt-get upgrade libstdc++6
+    sudo apt-get dist-upgrade
+    ```
+
+- Now it's should be good to run ```monoserver```:
+  ![image](https://user-images.githubusercontent.com/1754214/167330819-dde8e139-8257-4b31-b027-8d57b5fdc7c1.png)
