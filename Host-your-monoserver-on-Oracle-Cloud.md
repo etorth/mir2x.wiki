@@ -1,4 +1,4 @@
-You can host ```monoserver``` on **Oracle Cloud** without costing a penny. I wrote this tutorial as it can be a pain to configure it if next time I missed any detail.
+You can host ```monoserver``` on Oracle Cloud without costing a penny. I wrote this tutorial as it can be a pain to configure it if next time I missed any detail.
 
 This can also be a general tutorial to configure any ```headless``` remote linux server running with Oracle Cloud.
 
