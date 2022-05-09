@@ -310,8 +310,9 @@ Remote VM instance has no monitor, we needs a headless ```VNC``` server running 
     sudo apt-get dist-upgrade
     ```
 
-- Now it's should be good to run ```monoserver``` on remote VM instance:
-  ![image](https://user-images.githubusercontent.com/1754214/167330819-dde8e139-8257-4b31-b027-8d57b5fdc7c1.png)
+- Now it's should be good to run ```monoserver``` on remote VM instance:  
+  ![image](https://user-images.githubusercontent.com/1754214/167331476-4137b22d-6f93-418f-a804-79ec1cfcc307.png)
+
 
 - Locally run the ```client``` side with ```--server-ip``` option:
   ![image](https://user-images.githubusercontent.com/1754214/167331239-56177a37-c83e-44cf-9d4a-157d7dfe6b8b.png)
