@@ -1,8 +1,8 @@
 You can host ```monoserver``` on **Oracle Cloud** without costing a penny. I wrote this tutorial as it can be a pain to configure it if next time I missed any detail.
 
-This can also be a general tutorial to configure a ```headless``` remote linux server for ```VNC```.
+This can also be a general tutorial to configure any ```headless``` remote linux server.
 
-# Create Oracle Cloud VM Instance
+## Create Oracle Cloud VM Instance
 
 Oracle Cloud has a convenient ```always-free``` plan which supports you to create virtual machine instances running with 2 cores and 1 GBytes memory, check the main page [here](https://www.oracle.com/cloud/free/?source=CloudFree_CTA1_Default&intcmp=CloudFree_CTA1_Default).
 
