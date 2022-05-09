@@ -300,7 +300,8 @@ Remote VM instance has no monitor, we needs a headless ```VNC``` server running 
 ```mir2x``` can get built after you install ```gcc-11``` in VM instance, I tried but because of the limited ```1 GBytes``` memory, the compilation fails. Alternatively I just build the server locally and upload to the VM instance.
 
 - To upload any file to the VM instance, the ```ssh``` session needs ```SFTP``` service enabled. Go to the same place where we configure the ```ssh``` to connect to the VM instance, but this time we additionally enable the ```SFTP protocol```:
-  ![image](https://user-images.githubusercontent.com/1754214/167329728-dea5eef8-b73a-4a2c-b9d5-8deb6ac83836.png)
+  ![image](https://user-images.githubusercontent.com/1754214/167469243-2fcdd701-0e7b-495c-b161-4148653f8533.png)
+
 
 - Then connect to the VM instance, the ```ssh browser``` is now enabled as high-lighted, it support file drag-and-drop, upload the ```monoserver```:
   ![image](https://user-images.githubusercontent.com/1754214/167330231-7ae76516-620a-4c6e-a9e1-9357010a9d74.png)
