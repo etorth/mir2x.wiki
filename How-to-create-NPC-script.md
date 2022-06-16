@@ -17,8 +17,6 @@ Put the script in ```<server-dir>/script/npc``` to get automatically loaded.
 ### NPC script is written in lua, an example for the ```栗子商人```
 
 ```lua
-setNPCLook(3)
-setNPCGLoc(382, 141)
 
 local function onSellChestnut(uid, chestnutName, currTagName, lastTagName)
     local priceTable = {
@@ -56,7 +54,7 @@ local function onSellChestnut(uid, chestnutName, currTagName, lastTagName)
     end
 end
 
-processNPCEvent =
+setEventHandler(
 {
     [SYS_NPCINIT] = function(uid, value)
         if uidQueryRedName(uid) then
@@ -88,7 +86,7 @@ processNPCEvent =
     ["npc_goto_trade"] = function(uid, value)
         onSellChestnut(uid, value, "npc_goto_trade", SYS_NPCINIT)
     end,
-}
+})
 ```
 
 Another example to support daily quest, quests are modeled by FSM, take ```铁匠``` as example:
